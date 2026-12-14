@@ -85,18 +85,26 @@ const marks = [
     }
 
     :global(a:hover) .album-photo .album-corner[data-corner='0'],
+    :global(.album-entry:hover) .album-photo .album-corner[data-corner='0'],
+    :global(.album-entry:focus-within) .album-photo .album-corner[data-corner='0'],
     .album-photo:hover .album-corner[data-corner='0'] {
         transform: translate(var(--pull), var(--pull));
     }
     :global(a:hover) .album-photo .album-corner[data-corner='1'],
+    :global(.album-entry:hover) .album-photo .album-corner[data-corner='1'],
+    :global(.album-entry:focus-within) .album-photo .album-corner[data-corner='1'],
     .album-photo:hover .album-corner[data-corner='1'] {
         transform: translate(calc(var(--pull) * -1), var(--pull));
     }
     :global(a:hover) .album-photo .album-corner[data-corner='2'],
+    :global(.album-entry:hover) .album-photo .album-corner[data-corner='2'],
+    :global(.album-entry:focus-within) .album-photo .album-corner[data-corner='2'],
     .album-photo:hover .album-corner[data-corner='2'] {
         transform: translate(var(--pull), calc(var(--pull) * -1));
     }
     :global(a:hover) .album-photo .album-corner[data-corner='3'],
+    :global(.album-entry:hover) .album-photo .album-corner[data-corner='3'],
+    :global(.album-entry:focus-within) .album-photo .album-corner[data-corner='3'],
     .album-photo:hover .album-corner[data-corner='3'] {
         transform: translate(calc(var(--pull) * -1), calc(var(--pull) * -1));
     }
@@ -106,6 +114,8 @@ const marks = [
             transition: none;
         }
         :global(a:hover) .album-photo .album-corner,
+        :global(.album-entry:hover) .album-photo .album-corner,
+        :global(.album-entry:focus-within) .album-photo .album-corner,
         .album-photo:hover .album-corner {
             transform: none !important;
         }

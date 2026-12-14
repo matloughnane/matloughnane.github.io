@@ -1,0 +1,83 @@
+---
+layout: ../../layouts/post-layout.astro
+title: "Hex Ranger: A Zen Flying Adventure"
+author: Matthew Loughnane
+description: Hex Ranger, my new game from Hexa Studios, is out now on iPhone and Android. A calm flying adventure across planets no one has seen. No enemies, no timer, and it's free.
+categories: [ Code ]
+tags: [ hexa, code, game ]
+image: /assets/images/code/2026-hex-ranger/hex-ranger-icon.png
+comments: false
+recipe: false
+learn_more: "Get Hex Ranger"
+---
+
+import AppStoreBadges from '../../components/hexa/app-store-badges.astro';
+import ImageGallery from '../../components/ui/image-gallery.astro';
+
+My latest project from Hexa Studios is out now. **Hex Ranger** is a calm flying adventure for iPhone, iPad and Android. You're a ranger in a small survey ship, charting planets no one has seen, and you explore them at your own pace. Nothing chases you, and there's no timer. It's free.
+
+<AppStoreBadges
+    apple="https://apps.apple.com/us/app/hex-ranger/id6843464421"
+    google="https://play.google.com/store/apps/details?id=co.hexastudios.hexranger"
+/>
+
+<div style="width:100%; max-width:100%; margin: 0 auto;">
+<video src="https://hexa-studios-cdn.lon1.digitaloceanspaces.com/videos/hex-ranger/hex-ranger-launch.mp4" poster="/assets/images/code/2026-hex-ranger/launch-video-poster.jpg" controls preload="metadata" style="width:100%; height:auto; max-width:100%; display:block;"></video>
+</div>
+
+Every shot is footage from the game itself.
+
+## Why I Made It
+
+Hex Ranger started with a few spare days. I used to love the Top Gun game on the PlayStation 2, and I wanted to see if I could capture that feeling of flying on a phone, with controls made for a touchscreen. I'd used Unity before for The Adventures of the Boy Wonder, so that's where I started.
+
+Once the flying felt right, the rest followed. But first and foremost I wanted it to be a zen game, something to play to chill out: just fly around while the weather and the lighting change.
+
+## Gather Hexium
+
+You fly low over each planet to gather hexium, the glowing crystals scattered across it. It comes in five colours, violet, amber, frost, tide and rose, and each grows in its own kind of land, from meadows and canyons to mountain peaks, coasts and shard fields.
+
+![The ship flying low over a pink lake towards a trail of hexium crystals](/assets/images/code/2026-hex-ranger/hexium-trail.jpg)
+
+Some hexium is out of reach from the air. Set down, climb out of the ship and cross the ground in your jetpack suit to mine the geodes on foot.
+
+![The ranger in the suit beside a large rose geode under a purple aurora](/assets/images/code/2026-hex-ranger/rose-geode.jpg)
+
+## Restore the Plinths
+
+Every planet has old stone plinths waiting to wake. Bring them the right mix of hexium and their beacons light up, one by one. With every plinth lit, the jump drive charges, and you can jump to a new planet with its own colours, land and skies.
+
+![The ship arriving over a turquoise sea towards a green coast with stone ruins on the headland](/assets/images/code/2026-hex-ranger/coast-arrival.jpg)
+
+## A World That Never Ends
+
+There are no hand-built levels. Each planet grows from a single seed number, and the hills, cliffs, coasts, forests and hexium are all generated in 400-metre squares as you fly, so there's always another coast or valley over the horizon. Day turns to night, mist and storms roll in and clear, and the aurora lights up the sky. Even the music is played live by the game, with no music files, so it never quite repeats.
+
+![The ship flying through mist over a dark forest towards a tall violet crystal spire](/assets/images/code/2026-hex-ranger/violet-spire.jpg)
+
+<ImageGallery
+    imagePath="/assets/images/code/2026-hex-ranger/gallery"
+    altText="Hex Ranger gameplay"
+/>
+
+## How It's Built
+
+- Built in **Unity 6** with the Universal Render Pipeline, in C#
+- The survey ship and the ranger were modelled in **Blender**, with the ranger's animations from Mixamo
+- Text managed in **Tolgee**, ready for other languages
+- The [website](https://hexranger.hexastudios.co) is built with **Astro**, like this blog
+
+There's nothing to sign up for. The game has no accounts, no analytics and no ads at launch, and if you play before ads arrive, you'll never see them.
+
+## Download Now
+
+> Hex Ranger arrived on Google Play on 5 December and on the App Store on 10 December. It runs on iOS 15+ and Android 8+.
+
+Find out more at [hexranger.hexastudios.co](https://hexranger.hexastudios.co), and read more about [why I made it](https://hexranger.hexastudios.co/blog/why-i-made-hex-ranger/) and [how it's built](https://hexranger.hexastudios.co/blog/how-hex-ranger-is-built/) on the Hex Ranger blog.
+
+<br/>
+<AppStoreBadges
+    apple="https://apps.apple.com/us/app/hex-ranger/id6843464421"
+    google="https://play.google.com/store/apps/details?id=co.hexastudios.hexranger"
+/>
+<br/>
