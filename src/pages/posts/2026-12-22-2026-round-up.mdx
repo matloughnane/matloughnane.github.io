@@ -2,7 +2,7 @@
 layout: ../../layouts/post-layout.astro
 title: "2026 Round Up"
 author: Matthew Loughnane
-description: A look back at 2026. A new look for the site, AI experiments, the Arranmore Challenge app, Hex Ranger, a new job at Supermetrics, and a few trips along the way.
+description: A look back at 2026. A new look for the site, AI experiments, the Arranmore Challenge app, Hex Ranger, hexshell, a new job at Supermetrics, and a few trips along the way.
 categories: [ Code, Travel ]
 tags: [ hexa, code, travel, round-up ]
 image: /assets/images/code/2026-hex-ranger/coast-arrival.jpg
@@ -13,7 +13,7 @@ learn_more: "2026 Was Fun"
 
 import AppStoreBadges from '../../components/hexa/app-store-badges.astro';
 
-2026 was a busy one. A new look for this site, a lot of time spent experimenting with AI, a tournament app for Arranmore, a new game, a new job, and a few trips in between. Here's how the year went.
+2026 was a busy one. A new look for this site, a lot of time spent experimenting with AI, a tournament app for Arranmore, a new game, my first app with Pro features, a new job, and a few trips in between. Here's how the year went.
 
 # Winter Sun in Tenerife
 
@@ -64,6 +64,16 @@ It arrived on Google Play on 5 December and on the App Store on 10 December, and
     google="https://play.google.com/store/apps/details?id=co.hexastudios.hexranger"
 />
 <br/>
+
+# hexshell
+
+[hexshell](https://hexshell.hexastudios.co) is my first solo app with Pro features: a native Android SSH client for people who look after servers from their phone. It isn't for everyone, but if you regularly connect to servers or your own machines while you're away from your desk, it's a really powerful thing to have in your pocket.
+
+For years I used JuiceSSH. It did the basics well, but I wanted to look after Hexa Studios projects properly from my phone, not just open a terminal and hope I remembered the right commands. hexshell is the app I wanted: saved servers and keys, jump hosts, a fast native terminal, and sessions that stay connected with Mosh and tmux when you walk out of Wi-Fi coverage or jump on a train.
+
+The part I'm proudest of is containers. Every Docker and Podman container on a server is listed with its uptime, CPU and memory, and from there you can label it, restart it, open a shell inside it in two taps, or follow its logs live. There's also an optional AI assistant that turns plain English like "find the five biggest files in this folder" into the right command for the server you're on. It's off until you switch it on, uses your own API key, and nothing runs until you tap it.
+
+hexshell is free to download and use, with no account, no ads and no analytics. Pro is a one-off £5.99 in-app purchase, with no subscription, adding containers, live server stats, port forwarding, the AI assistant and unlimited snippets. It's out now on Google Play.
 
 # Helsinki and Supermetrics
 
